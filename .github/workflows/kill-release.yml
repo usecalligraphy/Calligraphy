@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: The version to withdraw, as MAJOR.MINOR.PATCH
+        description: Release Target, as MAJOR.MINOR.PATCH
         required: true
         type: string
       delete-branch:
-        description: Also delete the release branch named after this version
+        description: Delete Branch
         required: false
         type: boolean
         default: false

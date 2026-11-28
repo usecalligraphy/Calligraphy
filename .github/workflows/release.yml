@@ -3,16 +3,16 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: The version to release, as MAJOR.MINOR.PATCH; the version on main when empty
+        description: The version to release, as MAJOR.MINOR.PATCH
         required: false
         type: string
       skip-checks:
-        description: Release even if the checks on the latest commit aren't all green
+        description: Breakglass
         required: false
         type: boolean
         default: false
       dry-run:
-        description: Prepare the release without pushing or publishing anything
+        description: Dry Run
         required: false
         type: boolean
         default: false
