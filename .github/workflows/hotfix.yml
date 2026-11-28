@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       release:
-        description: The release whose branch receives the hotfix, as MAJOR.MINOR.PATCH
+        description: Hotfix Target, as MAJOR.MINOR.PATCH
         required: true
         type: string
       commits:
@@ -11,11 +11,11 @@ on:
         required: true
         type: string
       version:
-        description: The version to release, as MAJOR.MINOR.PATCH; the next patch version when empty
+        description: New Version, as MAJOR.MINOR.PATCH
         required: false
         type: string
       dry-run:
-        description: Prepare the hotfix without pushing or publishing anything
+        description: Dry Run
         required: false
         type: boolean
         default: false
